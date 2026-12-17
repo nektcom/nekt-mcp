@@ -49,14 +49,17 @@ The registry name `com.nekt/mcp` comes from this repository's server.json, not f
 | Claude Code with a token: `--header "Authorization: Bearer MCP_TOKEN"` | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
 | ChatGPT requires a Plus, Team or Enterprise subscription | https://docs.nekt.com/integrations/chatgpt | 2026-12-17 |
 | ChatGPT uses OAuth with Dynamic Client Registration (DCR); no client ID or secret | https://docs.nekt.com/integrations/chatgpt | 2026-12-17 |
-| ChatGPT steps: chatgpt.com/plugins, **+**, name, Server URL, OAuth, DCR, empty scopes, OIDC off, accept the warning, sign in | https://docs.nekt.com/integrations/chatgpt | 2026-12-17 |
+| ChatGPT steps: chatgpt.com/plugins, **Add** at the top right, **Add custom MCP server**, name, Server URL, OAuth, DCR, empty scopes, OIDC off, accept the warning, create the plugin, sign in | https://docs.nekt.com/integrations/chatgpt | 2026-12-17 |
 | ChatGPT OAuth endpoints (authorize, token, register, base URL, resource) | https://docs.nekt.com/integrations/chatgpt | 2026-12-17 |
 | Maestro, Adapta's AI agent, has Nekt in its connector catalog; **Conectores**, search `Nekt`, **Conectar**, sign in | https://docs.nekt.com/integrations/adapta-maestro | 2026-12-17 |
 | Maestro on your own cloud: **Adicionar via URL** with **Tipo** `http`, your endpoint and an access token | https://docs.nekt.com/integrations/adapta-maestro | 2026-12-17 |
 | Cursor: `~/.cursor/mcp.json` with only the URL; sign in to Nekt when Cursor asks | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
 | Cursor: the install link and bearer token configurations | https://docs.nekt.com/integrations/cursor | 2026-12-17 |
 | VS Code: `mcp.json` with `servers.nekt` of type `http`, the install link, start the server and sign in | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
-| Codex uses a bearer token through `NEKT_MCP_BEARER_TOKEN` and `codex mcp add ... --bearer-token-env-var` | https://docs.nekt.com/integrations/codex | 2026-12-17 |
+| Codex signs in with OAuth: `codex mcp add nekt --url https://mcp.nekt.com/mcp` opens the Nekt sign-in page, where you choose the token Codex uses | https://docs.nekt.com/integrations/codex | 2026-12-17 |
+| Codex: if the browser does not open or the sign-in expires, run `codex mcp login nekt` | https://docs.nekt.com/integrations/codex | 2026-12-17 |
+| The Codex CLI and the IDE extension share this setup | https://docs.nekt.com/integrations/codex | 2026-12-17 |
+| Codex with a bearer token where a browser sign-in is not possible: `NEKT_MCP_BEARER_TOKEN` with `--bearer-token-env-var`, or `~/.codex/config.toml` | https://docs.nekt.com/integrations/codex | 2026-12-17 |
 | Tokens are created in the **Access tokens** section of the Nekt MCP page | https://docs.nekt.com/mcp-server/setup | 2026-12-17 |
 | Microsoft 365 Copilot: add Nekt as a Model Context Protocol tool to a Copilot Studio agent, with a bearer token | https://docs.nekt.com/integrations/microsoft-365-copilot | 2026-12-17 |
 | OpenClaw: register Nekt with the mcporter skill and a bearer token | https://docs.nekt.com/integrations/openclaw | 2026-12-17 |
