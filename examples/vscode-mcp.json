@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "nekt": {
+      "type": "http",
+      "url": "https://mcp.nekt.com/mcp"
+    }
+  }
+}

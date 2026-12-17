@@ -1,0 +1,5 @@
+Add Nekt to VS Code (opens VS Code with the server ready to install; click Install, start the "nekt" server and sign in to Nekt when asked):
+
+vscode:mcp/install?%7B%22name%22%3A%22nekt%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.nekt.com%2Fmcp%22%7D
+
+Manual setup: put vscode-mcp.json in your mcp.json.

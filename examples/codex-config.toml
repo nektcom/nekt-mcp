@@ -1,0 +1,5 @@
+# ~/.codex/config.toml
+# Set NEKT_MCP_BEARER_TOKEN in your environment first.
+[mcp_servers.nekt]
+url = "https://mcp.nekt.com/mcp"
+bearer_token_env_var = "NEKT_MCP_BEARER_TOKEN"

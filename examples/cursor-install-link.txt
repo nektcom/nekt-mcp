@@ -1,0 +1,8 @@
+Add Nekt to Cursor (opens Cursor with the server ready to install; click Install, then sign in to Nekt in the browser window that opens):
+
+cursor://anysphere.cursor-deeplink/mcp/install?name=nekt&config=eyJ1cmwiOiJodHRwczovL21jcC5uZWt0LmNvbS9tY3AifQ%3D%3D
+
+Manual setup: put cursor-mcp.json in ~/.cursor/mcp.json (global) or .cursor/mcp.json (project).
+To use a bearer token, use cursor-bearer-mcp.json, or cursor-bearer-env-mcp.json to keep the token out of the file
+(set NEKT_MCP_BEARER_TOKEN in your shell profile). For a project-scoped mcp.json committed to the repository,
+use the environment variable version.

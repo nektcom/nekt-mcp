@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nekt": {
+      "url": "https://mcp.nekt.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:NEKT_MCP_BEARER_TOKEN}"
+      }
+    }
+  }
+}
