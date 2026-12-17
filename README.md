@@ -1,6 +1,6 @@
 # Nekt MCP
 
-The remote MCP server of [Nekt](https://www.nekt.com). Connect Claude, ChatGPT, Cursor, VS Code, Codex, n8n, Make or any MCP client to your company data, a governed data warehouse, your context layer and the apps your team uses, through one server.
+The remote MCP server of [Nekt](https://www.nekt.com). Connect Claude, ChatGPT, Maestro, Cursor, VS Code, Codex, n8n, Make or any MCP client to your company data, a governed data warehouse, your context layer and the apps your team uses, through one server.
 
 This repository holds documentation and client configuration examples. There is no code to install: the server runs on Nekt. The reference is the [Nekt documentation](https://docs.nekt.com/mcp-server/introduction); this repository is kept in sync with it.
 
@@ -61,6 +61,18 @@ Requires a ChatGPT Plus, Team or Enterprise subscription. The connection uses OA
 
 The OAuth endpoints are in [`examples/chatgpt-connector-fields.md`](examples/chatgpt-connector-fields.md). Guide: [ChatGPT](https://docs.nekt.com/integrations/chatgpt).
 
+### Maestro
+
+Nekt is in the connector catalog of Maestro, Adapta's AI agent, so you start the connection in Maestro.
+
+1. In Maestro, click **Conectores** in the sidebar and stay on the **Conectores** tab (not **Integrações**).
+2. Search for `Nekt` and click **Conectar**.
+3. Sign in to Nekt in the window that opens and allow the connection.
+
+On your own cloud (GCP or AWS), use **Adicionar via URL** instead, with **Tipo** `http`, your workspace's endpoint and an access token created on the Nekt MCP page.
+
+Guide: [Adapta Maestro](https://docs.nekt.com/integrations/adapta-maestro).
+
 ### Cursor
 
 Put this in `~/.cursor/mcp.json` and sign in to Nekt when Cursor asks:
@@ -102,6 +114,15 @@ codex mcp add nekt --url https://mcp.nekt.com/mcp --bearer-token-env-var NEKT_MC
 ```
 
 Guide: [Codex](https://docs.nekt.com/integrations/codex).
+
+### More clients
+
+The Nekt documentation has step-by-step guides for these clients:
+
+- [Microsoft 365 Copilot](https://docs.nekt.com/integrations/microsoft-365-copilot): add Nekt as a Model Context Protocol tool to a Copilot Studio agent, with a bearer token.
+- [OpenClaw](https://docs.nekt.com/integrations/openclaw): register Nekt with the mcporter skill and a bearer token.
+- [Hermes](https://docs.nekt.com/integrations/hermes): add Nekt under `mcp_servers` in `~/.hermes/config.yaml`, with a bearer token.
+- [Lovable](https://docs.nekt.com/integrations/lovable): add Nekt as a personal connector with OAuth or a bearer token to build apps on your data.
 
 ### n8n, Make, servers and headless agents
 
