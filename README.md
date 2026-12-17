@@ -172,3 +172,7 @@ A token reaches only what its creator can reach in Nekt. A scoped token narrows 
 ## About this repository
 
 Nekt provides the server and the platform. This repository documents how to connect to it and is updated from the Nekt documentation whenever the MCP pages change. If the two ever differ, the documentation is the reference. For help, use the support channels in Nekt; issues are not tracked here.
+
+## License
+
+The documentation and examples in this repository are under the [MIT License](LICENSE). The Nekt name and logo are trademarks of Nekt and are not covered by it.

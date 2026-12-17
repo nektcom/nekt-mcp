@@ -172,3 +172,7 @@ Um token só alcança o que quem o criou alcança na Nekt. Um token com escopo r
 ## Sobre este repositório
 
 A Nekt fornece o servidor e a plataforma. Este repositório documenta como se conectar e é atualizado a partir da documentação da Nekt sempre que as páginas de MCP mudam. Se os dois divergirem, vale a documentação. Para ajuda, use os canais de suporte dentro da Nekt; as issues não são acompanhadas aqui.
+
+## Licença
+
+A documentação e os exemplos deste repositório estão sob a [Licença MIT](LICENSE). O nome e o logo da Nekt são marcas da Nekt e não fazem parte dela.
