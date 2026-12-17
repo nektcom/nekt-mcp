@@ -3,13 +3,19 @@
   "name": "com.nekt/mcp",
   "title": "Nekt MCP",
   "description": "Nekt connects AI agents to your data, context layer and apps through one governed MCP server.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.nekt.com",
+  "repository": {
+    "url": "https://github.com/nektcom/nekt-mcp",
+    "source": "github"
+  },
   "icons": [
     {
       "src": "https://cdn.prod.website-files.com/65f1ba24bec70068a8838fc6/660edb19b06e1858d54d001a_nekt%20-%20favicon%20large%20(1).png",
       "mimeType": "image/png",
-      "sizes": ["256x256"]
+      "sizes": [
+        "256x256"
+      ]
     }
   ],
   "remotes": [
@@ -18,18 +24,17 @@
       "url": "https://mcp.nekt.com/mcp",
       "headers": [
         {
-          "name": "Authorization",
           "description": "Optional. Use it only with a Bearer token created in the Access tokens section of the Nekt MCP page. Leave it out to sign in with OAuth in the browser.",
-          "isRequired": false,
-          "isSecret": true,
           "value": "Bearer {nekt_access_token}",
+          "isSecret": true,
           "variables": {
             "nekt_access_token": {
               "description": "Nekt access token, created in the Access tokens section of the Nekt MCP page in Nekt.",
               "isRequired": true,
               "isSecret": true
             }
-          }
+          },
+          "name": "Authorization"
         }
       ]
     }

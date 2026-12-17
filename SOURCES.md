@@ -54,7 +54,8 @@ The registry name `com.nekt/mcp` comes from this repository's server.json, not f
 | Maestro, Adapta's AI agent, has Nekt in its connector catalog; **Conectores**, search `Nekt`, **Conectar**, sign in | https://docs.nekt.com/integrations/adapta-maestro | 2026-12-17 |
 | Maestro on your own cloud: **Adicionar via URL** with **Tipo** `http`, your endpoint and an access token | https://docs.nekt.com/integrations/adapta-maestro | 2026-12-17 |
 | Cursor: `~/.cursor/mcp.json` with only the URL; sign in to Nekt when Cursor asks | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
-| Cursor: the install link and bearer token configurations | https://docs.nekt.com/integrations/cursor | 2026-12-17 |
+| Cursor: the install link | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
+| Cursor: the bearer token configurations, including the token in an environment variable | https://docs.nekt.com/integrations/cursor | 2026-12-17 |
 | VS Code: `mcp.json` with `servers.nekt` of type `http`, the install link, start the server and sign in | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
 | Codex signs in with OAuth: `codex mcp add nekt --url https://mcp.nekt.com/mcp` opens the Nekt sign-in page, where you choose the token Codex uses | https://docs.nekt.com/integrations/codex | 2026-12-17 |
 | Codex: if the browser does not open or the sign-in expires, run `codex mcp login nekt` | https://docs.nekt.com/integrations/codex | 2026-12-17 |
