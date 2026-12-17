@@ -2,7 +2,7 @@
 
 Requires a ChatGPT Plus, Team or Enterprise subscription (for MCP support). The connection uses OAuth with Dynamic Client Registration (DCR): no client ID or secret.
 
-In ChatGPT, go to https://chatgpt.com/plugins, click the **+** button in the search bar and fill in:
+In ChatGPT, go to https://chatgpt.com/plugins, click **Add** at the top right, then **Add custom MCP server**, and fill in:
 
 | Field in ChatGPT | Value |
 | --- | --- |

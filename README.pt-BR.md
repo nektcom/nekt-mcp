@@ -54,7 +54,7 @@ Abra o Claude Code, rode `/mcp`, escolha **nekt** e entre na Nekt na janela do n
 
 Exige assinatura ChatGPT Plus, Team ou Enterprise. A conexão usa OAuth com Dynamic Client Registration (DCR), então não precisa de client ID nem de secret.
 
-1. Abra [chatgpt.com/plugins](https://chatgpt.com/plugins) e clique no **+** da barra de busca.
+1. Abra [chatgpt.com/plugins](https://chatgpt.com/plugins), clique em **Add** no canto superior direito e depois em **Add custom MCP server**.
 2. Dê o nome `nekt`, mantenha **Server URL**, informe `https://mcp.nekt.com/mcp` e escolha **OAuth** em **Authentication**.
 3. Em **Advanced OAuth settings**, escolha **Dynamic Client Registration (DCR)**, deixe os escopos padrão vazios e o **OIDC enabled** desligado.
 4. Confirme o aviso de servidor personalizado, crie o plugin e entre na Nekt.
@@ -106,12 +106,11 @@ Adicione isto ao seu `mcp.json`, inicie o servidor `nekt` e entre na Nekt quando
 
 ### Codex
 
-O Codex usa Bearer token. Crie um na seção **Access tokens** da página Nekt MCP e rode:
-
 ```bash
-export NEKT_MCP_BEARER_TOKEN="MCP_TOKEN"
-codex mcp add nekt --url https://mcp.nekt.com/mcp --bearer-token-env-var NEKT_MCP_BEARER_TOKEN
+codex mcp add nekt --url https://mcp.nekt.com/mcp
 ```
+
+O Codex detecta que a Nekt aceita OAuth e abre a página de login da Nekt no navegador. Entre e escolha o token que o Codex vai usar. Se o navegador não abrir, ou se o login expirar depois, rode `codex mcp login nekt`. O Codex CLI e a extensão para IDE usam a mesma configuração. Para usar Bearer token onde não dá para entrar pelo navegador, veja [`examples/codex-bearer.sh`](examples/codex-bearer.sh) e [`examples/codex-config.toml`](examples/codex-config.toml).
 
 Guia: [Codex](https://docs.nekt.com/integrations/codex).
 

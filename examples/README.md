@@ -13,12 +13,13 @@ Configuration for each client, as shown in the Nekt documentation. All files use
 | Cursor | OAuth (browser) | [`cursor-mcp.json`](cursor-mcp.json), [`cursor-install-link.txt`](cursor-install-link.txt) |
 | Cursor | Bearer token | [`cursor-bearer-mcp.json`](cursor-bearer-mcp.json), [`cursor-bearer-env-mcp.json`](cursor-bearer-env-mcp.json) |
 | VS Code | OAuth (browser) | [`vscode-mcp.json`](vscode-mcp.json), [`vscode-install-link.txt`](vscode-install-link.txt) |
+| Codex | OAuth (browser) | [`codex-oauth.sh`](codex-oauth.sh) |
 | Codex | Bearer token | [`codex-bearer.sh`](codex-bearer.sh), [`codex-config.toml`](codex-config.toml) |
 | n8n, Make, servers, CI, headless agents | Bearer token | [`generic-bearer-mcp.json`](generic-bearer-mcp.json) |
 
 Notes:
 
-- The Codex guide states that the OAuth login flow (`codex mcp login nekt`) is not supported for Nekt, so the Codex files use a bearer token.
+- Codex signs in to Nekt with OAuth in the browser (`codex-oauth.sh`). The Codex bearer token files are for places where a browser sign-in is not possible, such as a server or CI. The Codex CLI and the IDE extension share this setup.
 - `cursor-bearer-env-mcp.json` applies the tip from the Cursor guide: keep the token in an environment variable and reference it with `${env:NEKT_MCP_BEARER_TOKEN}`.
 - The `vscode:` and `cursor:` install links are the ones shown in the Nekt documentation, kept as plain text so you can copy them.
 
