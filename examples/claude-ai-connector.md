@@ -13,7 +13,7 @@ To add it manually, open **Settings > Connectors > Add custom connector** in Cla
 | Name | `Nekt` |
 | Remote MCP server URL | `https://mcp.nekt.com/mcp` |
 
-Then click **Connect** and sign in to Nekt in the window that opens. The connector is also available in the mobile app.
+Then click **Connect**. In the Nekt window that opens, either paste an access token under **Connect with a token** and click **Connect**, or use the link at the bottom of the screen to sign in to Nekt and select a token. Create access tokens in the **Access tokens** section of the Nekt MCP page in Nekt. The connector is also available in the mobile app.
 
 On your own cloud (GCP or AWS), use the endpoint shown on the Nekt MCP page in Nekt instead of `https://mcp.nekt.com/mcp`.
 

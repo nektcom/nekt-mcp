@@ -44,7 +44,7 @@ The registry name `com.nekt/mcp` comes from this repository's server.json, not f
 | On your own cloud, replace the endpoint with the one on the Nekt MCP page (sidebar item **Nekt MCP**, app.nekt.ai/mcp) | https://docs.nekt.com/mcp-server/setup | 2026-12-17 |
 | Claude: the add-custom-connector link opens Claude with the connector filled in; click **Add** | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
 | Claude, manual setup: **Settings > Connectors > Add custom connector**, name `Nekt`, paste the endpoint | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
-| Claude: click **Connect** and sign in to Nekt | https://docs.nekt.com/integrations/claude | 2026-12-17 |
+| Claude: click **Connect**, then either paste a token under **Connect with a token** and click **Connect**, or use the link at the bottom of the screen to sign in to Nekt and select a token | https://docs.nekt.com/integrations/claude | 2026-12-24 |
 | Claude Code: `claude mcp add --transport http --scope user nekt https://mcp.nekt.com/mcp`, then `/mcp`, choose **nekt** and sign in | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
 | Claude Code with a token: `--header "Authorization: Bearer MCP_TOKEN"` | https://docs.nekt.com/mcp-server/introduction | 2026-12-17 |
 | ChatGPT requires a Plus, Team or Enterprise subscription | https://docs.nekt.com/integrations/chatgpt | 2026-12-17 |

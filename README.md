@@ -38,7 +38,7 @@ The examples use the endpoint for workspaces hosted by Nekt, `https://mcp.nekt.c
 
 1. Open [Add Nekt to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Nekt&connectorUrl=https%3A%2F%2Fmcp.nekt.com%2Fmcp). Claude opens with the connector filled in. Click **Add**.
 2. To add it manually instead, open **Settings > Connectors > Add custom connector**, name it `Nekt` and paste `https://mcp.nekt.com/mcp`.
-3. Click **Connect** and sign in to Nekt in the window that opens.
+3. Click **Connect**. In the Nekt window that opens, either paste an access token under **Connect with a token** and click **Connect**, or use the link at the bottom of the screen to sign in to Nekt and select a token.
 
 Guide: [Claude](https://docs.nekt.com/integrations/claude).
 
